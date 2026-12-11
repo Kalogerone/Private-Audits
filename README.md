@@ -1,6 +1,18 @@
 # Private-Audits
 A repo containing all audits done under a firm or privately
 
+## CODESPECT - EBSI Licences 23 Nov, 2026 - 26 Nov, 2026
+
+[Report](https://github.com/CODESPECT-security/audit-reports/blob/main/077-EBSI_LICENCES.pdf)
+
+## Sherlock - Vesu 19 Nov, 2026 - 22 Nov, 2026
+
+Report is in progress
+
+## Sherlock - Archer Money 29 Oct, 2026 - 19 Nov 2026
+
+Report is in progress
+
 ## CODESPECT - Frax 30 Sep, 2026 - 02 Oct, 2026
 
 [Report](https://github.com/CODESPECT-security/audit-reports/blob/main/070_Frax_Router_MultihopV2.pdf)
