@@ -1,6 +1,10 @@
 # Private-Audits
 A repo containing all audits done under a firm or privately
 
+## CODESPECT - Troves 08 Dec, 2026 - 14 Dec, 2026
+
+In progress
+
 ## CODESPECT - EBSI Licences 23 Nov, 2026 - 26 Nov, 2026
 
 [Report](https://github.com/CODESPECT-security/audit-reports/blob/main/077-EBSI_LICENCES.pdf)
